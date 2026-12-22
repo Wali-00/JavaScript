@@ -7,6 +7,7 @@
 </head>
 <body>
     <h1>Learning JavaScript</h1>
+    <h1>Dom basics</h1>
     <p> We can use scripts in two ways: </p>
     <ul>
         <li>Inline scripts</li>
@@ -16,6 +17,24 @@
         // Inline script example
         console.log("This is an inline script.");
         console.log("You can write JavaScript code directly within the <script> tags.");
+
+        const student = {
+            name: "John Doe",
+            age: 20,
+            major: function(subject){
+                console.log(`${this.name} is majoring in ${subject}.`);
+            }
+        }
+
+        const alLI = document.getElementsByTagName("li");
+        console.log(alLI);
+        for(const li of alLI){
+            console.log(li);
+        }
+        const alHeadings = document.getElementsByTagName("h1");
+        for(const heading of alHeadings){
+            console.log(heading.innerText);
+        }
     </script>
     <script src="script.js"></script>
 </body>
