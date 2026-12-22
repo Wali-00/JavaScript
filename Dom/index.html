@@ -4,6 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        #head{
+            color: aquamarine;
+        }
+    </style>
 </head>
 <body>
     <h1>Learning JavaScript</h1>
@@ -13,6 +18,15 @@
         <li>Inline scripts</li>
         <li>External scripts</li>
     </ul>
+    <section>
+        <h1 id="head">Foods i love</h1>
+        <li>Rice</li>
+        <li>biriyani</li>
+        <li>fish</li>
+        <li class="foreign">potato</li>
+        <li class="foreign">meet</li>
+        <li class="foreign">burger</li>
+    </section>
     <script>
         // Inline script example
         console.log("This is an inline script.");
@@ -34,6 +48,14 @@
         const alHeadings = document.getElementsByTagName("h1");
         for(const heading of alHeadings){
             console.log(heading.innerText);
+        }
+
+        const head1 = document.getElementById('head');
+        console.log(head1.innerText)
+        head1.innerText = "Foods i love to eat";
+        const foreignFood = document.getElementsByClassName('foreign');
+        for(const element of foreignFood){
+            console.log(element);
         }
     </script>
     <script src="script.js"></script>
